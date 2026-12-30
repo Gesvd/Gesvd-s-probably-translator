@@ -1,0 +1,7 @@
+# Local Steam Workshop publishing files
+/workshop/
+
+# Generated build and staging output
+/artifacts/
+bin/
+obj/

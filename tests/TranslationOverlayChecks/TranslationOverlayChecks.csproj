@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <GameDir Condition="'$(GameDir)' == ''">E:\steam\steamapps\common\Probably Stolen</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/TranslationPilot/TranslationOverlay.cs" Link="TranslationOverlay.cs" />
+    <Compile Include="../../src/TranslationPilot/TranslationMod.cs" Link="TranslationMod.cs" />
+    <Compile Include="../../src/TranslationPilot/TranslationStore.cs" Link="TranslationStore.cs" />
+    <Compile Include="../../src/TranslationPilot/TranslationJobs.cs" Link="TranslationJobs.cs" />
+    <Compile Include="../../src/TranslationPilot/TranslationText.cs" Link="TranslationText.cs" />
+    <Compile Include="../../src/TranslationPilot/TranslationLanguages.cs" Link="TranslationLanguages.cs" />
+    <Compile Include="../../src/TranslationPilot/TranslationProvider.cs" Link="TranslationProvider.cs" />
+    <Reference Include="Newtonsoft.Json" HintPath="$(GameDir)\Probably Stolen_Data\Managed\Newtonsoft.Json.dll" />
+  </ItemGroup>
+</Project>

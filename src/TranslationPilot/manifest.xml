@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>gesvd.deep-space-translation.pilot</ID>
+  <Name>Gesvd的深空翻译器 / Gesvd‘s probably translator</Name>
+  <Author>Gesvd</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>在翻译工作台扫描、批量翻译和校订第三方模组文本，支持多语言及英语中转。</Description>
+  <GameVersions>
+    <Version>1.0.2.2</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>TranslationPilot.dll</Assembly>
+  </Assemblies>
+  <Capabilities>
+    <Capability>network</Capability>
+  </Capabilities>
+</Manifest>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>gesvd.deep-space-translation.fixture</ID>
+  <Name>翻译试做版测试样例</Name>
+  <Author>Gesvd</Author>
+  <ModVersion>0.2.0</ModVersion>
+  <Description>在齿轮页显示普通补译、格式化补译、已有中文和一条供手动翻译的英文样例。</Description>
+  <GameVersions>
+    <Version>1.0.2.2</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>TranslationFixture.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>
