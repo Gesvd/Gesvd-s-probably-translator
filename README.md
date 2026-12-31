@@ -6,6 +6,12 @@
 
 面向《深空当铺：可能是偷的》`1.0.2.2`。翻译器读取已启用模组的语言表，在游戏内扫描缺少目标语言的条目、运行批量翻译、搜索并校订译文，以及管理术语和交换文件。译文按语言对和原文保存，下次启动会重新应用有效译文。
 
+## 开源许可
+
+本仓库的自有源码、测试、构建及启动脚本和项目文档采用 [GNU Affero General Public License v3.0](LICENSE)，SPDX 标识为 `AGPL-3.0-only`。这是本项目自有部分采用的许可版本，也是 LibreTranslate 使用的 AGPL v3。 [LibreTranslate 许可](https://github.com/LibreTranslate/LibreTranslate/tree/v1.9.6#license)
+
+配套引擎、第三方依赖和语言模型各自沿用其原有许可。配套包中的 `LocalEngine/licenses/`、`THIRD_PARTY_NOTICES.md`、`model-notices/` 和 `sources.zip` 保存相关许可、署名和源码资料。已启动的配套引擎也通过 `/runtime-translator/source` 提供该源码归档。
+
 ## 构建与交付
 
 在 PowerShell 中运行 `./Build.ps1`。完整构建和离线自检使用 .NET 9 SDK。游戏装在其他目录时，用 `-GameDir` 指定游戏根目录。
